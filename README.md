@@ -24,6 +24,7 @@ The We Are Atascadero Pride team consists of Cal Poly students. Over the course 
 - Diego Laredo - Designer
 - [Dinglin Liu](https://www.linkedin.com/in/dinglin-liu) - Designer
 - [Jaydon Chen](https://www.linkedin.com/in/jaydon-chen) - Tech Lead
+- [Ashley Navos](https://github.com/manavos) - Tech Lead
 - [Harold Huynh](https://www.linkedin.com/in/haroldhuynh) - Developer
 
 ## Getting Started And Contributing
