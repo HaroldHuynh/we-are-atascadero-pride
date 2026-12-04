@@ -4,9 +4,11 @@ A Cal Poly Hack4Impact project to refresh the We Are Atascadero Pride website an
 
 ## Table of Contents
 
-- [Overview](#overview)
-  - [Team](#team)
-- [Getting Started And Contributing](#getting-started-and-contributing)
+- [We Are Atascadero Pride](#we-are-atascadero-pride)
+  - [Table of Contents](#table-of-contents)
+  - [Overview](#overview)
+    - [Team](#team)
+  - [Getting Started And Contributing](#getting-started-and-contributing)
 
 ## Overview
 
@@ -22,6 +24,7 @@ The We Are Atascadero Pride team consists of Cal Poly students. Over the course 
 - Diego Laredo - Designer
 - [Dinglin Liu](https://www.linkedin.com/in/dinglin-liu) - Designer
 - [Jaydon Chen](https://www.linkedin.com/in/jaydon-chen) - Tech Lead
+- [Harold Huynh](https://www.linkedin.com/in/haroldhuynh) - Developer
 
 ## Getting Started And Contributing
 
